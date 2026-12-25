@@ -1,5 +1,7 @@
 # 🇳🇵 nepali-ocr-ai (लिपिकार AI)
 
+<img src="docs/logo.svg" alt="nepali-ocr-ai logo" width="120">
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python: 3.11+](https://img.shields.io/badge/Python-3.11+-brightgreen.svg)](https://www.python.org/)
 [![FastMCP Enabled](https://img.shields.io/badge/FastMCP-Stdio%20JSON--RPC-indigo.svg)](https://modelcontextprotocol.io/)
